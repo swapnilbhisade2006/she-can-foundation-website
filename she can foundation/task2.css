@@ -1,0 +1,299 @@
+sk2 · CSS
+/* ── Reset & Base ── */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    font-family: Georgia, serif;
+    background: radial-gradient(circle at top left, #ffe4f1 0%, #f8d8e7 35%, #f5e9ff 100%);
+    color: #40243f;
+    line-height: 1.6;
+}
+ 
+/* ── HEADER ── */
+header {
+    background-color: #9b3c7b;
+    padding: 16px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 20px rgba(155, 60, 123, 0.25);
+}
+ 
+header h1 {
+    color: white;
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+    text-align: center;
+}
+ 
+/* ── DARK MODE TOGGLE BUTTON ── */
+.theme.toggle {
+    background-color: #f7e8f4;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    border-radius: 30px;
+    padding: 6px 14px;
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: background-color 0.3s;
+}
+ 
+.theme.toggle:hover {
+    background-color: #eedcee;
+}
+ 
+/* ── NAVBAR ── */
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+ 
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    padding: 4px 2px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s, color 0.3s;
+}
+ 
+nav a:hover {
+    border-bottom: 2px solid #f7d0f2;
+    color: #ffe3fb;
+}
+ 
+/* ── HERO SECTION (first div) ── */
+body > div:first-of-type {
+    background: linear-gradient(135deg, #ffd3eb 0%, #f8c0ea 45%, #fff3f8 100%);
+    padding: 60px 10%;
+    text-align: center;
+}
+ 
+body > div:first-of-type h2 {
+    font-size: 2.2rem;
+    color: #6f2d64;
+    margin-bottom: 18px;
+    font-style: italic;
+}
+ 
+body > div:first-of-type p {
+    font-size: 1rem;
+    color: #555;
+    max-width: 680px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+}
+ 
+body > div:first-of-type img {
+    width: 100%;
+    max-width: 640px;
+    border-radius: 12px;
+    border: 3px solid #c0395b;
+    box-shadow: 0 8px 30px rgba(192, 57, 91, 0.2);
+    margin-top: 10px;
+}
+ 
+/* ── ABOUT SECTION (second div) ── */
+body > div:nth-of-type(2) {
+    padding: 60px 10%;
+    background-color: #f6e5f5;
+    border-top: 3px solid #e6c6e5;
+    border-bottom: 3px solid #e6c6e5;
+}
+ 
+body > div:nth-of-type(2) h2 {
+    font-size: 2rem;
+    color: #803163;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #d49ac9;
+    display: inline-block;
+}
+ 
+body > div:nth-of-type(2) p {
+    font-size: 0.98rem;
+    color: #4b2d44;
+    max-width: 800px;
+    margin-bottom: 16px;
+    line-height: 1.85;
+}
+ 
+/* ── JOIN US BUTTON SECTION (third div) ── */
+body > div:nth-of-type(3) {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #fff0f6;
+}
+ 
+body > div:nth-of-type(3) button {
+    background-color: #b1438d;
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    font-size: 1rem;
+    font-family: Georgia, serif;
+    border-radius: 30px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 18px rgba(177, 67, 141, 0.35);
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+ 
+body > div:nth-of-type(3) button:hover {
+    background-color: #8f276f;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 26px rgba(177, 67, 141, 0.45);
+}
+ 
+/* ── FOOTER ── */
+footer {
+    background-color: #6e335c;
+    color: #f5d6eb;
+    text-align: center;
+    padding: 36px 20px;
+    font-size: 0.88rem;
+    line-height: 2;
+}
+ 
+footer p, footer P {
+    margin: 4px 0;
+}
+ 
+footer a {
+    color: #f4bfea;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+ 
+footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+ 
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 16px 20px;
+    }
+ 
+    nav {
+        justify-content: center;
+    }
+ 
+    body > div:first-of-type,
+    body > div:nth-of-type(2) {
+        padding: 40px 6%;
+    }
+ 
+    body > div:first-of-type h2 {
+        font-size: 1.6rem;
+    }
+ 
+    body > div:nth-of-type(2) h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* ── DARK MODE / THEME OVERRIDES ── */
+body.dark-mode {
+    background: radial-gradient(circle at top left, #2e0f2e 0%, #39183f 35%, #2a1530 100%);
+    color: #f7e6fb;
+}
+
+body.dark-mode header {
+    background-color: #4a194b;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.35);
+}
+
+body.dark-mode .theme.toggle {
+    background-color: #3c1c3f;
+    border-color: rgba(255, 255, 255, 0.15);
+    color: #f4d3f7;
+}
+
+body.dark-mode .theme.toggle:hover {
+    background-color: #52204f;
+}
+
+body.dark-mode nav a {
+    color: #f6d7f8;
+}
+
+body.dark-mode nav a:hover {
+    color: #ffffff;
+    border-bottom-color: #c390e1;
+}
+
+body.dark-mode > div:first-of-type {
+    background: linear-gradient(135deg, #3b1941 0%, #4f1f53 45%, #2a142e 100%);
+}
+
+body.dark-mode > div:first-of-type h2,
+body.dark-mode > div:nth-of-type(2) h2 {
+    color: #f7d9f6;
+}
+
+body.dark-mode > div:first-of-type p,
+body.dark-mode > div:nth-of-type(2) p {
+    color: #e9d8ee;
+}
+
+body.dark-mode > div:nth-of-type(2) {
+    background-color: #341f3f;
+    border-top-color: #5a2b6a;
+    border-bottom-color: #5a2b6a;
+}
+
+body.dark-mode > div:nth-of-type(3) {
+    background-color: #351f3d;
+}
+
+body.dark-mode > div:nth-of-type(3) button {
+    background-color: #823c8b;
+    box-shadow: 0 4px 18px rgba(132, 60, 139, 0.4);
+}
+
+body.dark-mode > div:nth-of-type(3) button:hover {
+    background-color: #682e74;
+}
+
+body.dark-mode footer {
+    background-color: #26172d;
+    color: #e9d1f0;
+}
+
+body.dark-mode footer a {
+    color: #d4a5e5;
+}
+
+body.dark-mode footer a:hover {
+    color: #ffffff;
+}
+
+body.dark-mode .Toggle .moon {
+    display: inline;
+}
+
+body.dark-mode .Toggle .sun {
+    display: none;
+}
+
+.Toggle .moon {
+    display: none;
+}
